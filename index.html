@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Історія комп’ютерних ігор</title>
+<meta name="claude:search" content="Односторінковий сайт про історію комп’ютерних і відеоігор від 1950-х до сьогодні. Тут є короткі розповіді про кожну епоху, ключові дати та прості малюнки. Мінімалістична хронологія українською мовою з розділом про українські ігри.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Pixelify+Sans:wght@700&display=swap">
+<style>
+/* layout: one narrow column; each era = screen picture, years, title, short text, dated list */
+:root{--bg:#f4f5f8;--fg:#1a1d29;--muted:#585e70;--line:#d8dbe5;--accent:#3148c8;--screen:#141a30;--display:'Pixelify Sans','Courier New',monospace;--body:'Golos Text',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1018;--fg:#e7e9f2;--muted:#9da3b8;--line:#282d40;--accent:#97a7ff;--screen:#181f3a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1018;--fg:#e7e9f2;--muted:#9da3b8;--line:#282d40;--accent:#97a7ff;--screen:#181f3a;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+main{max-width:640px;margin:0 auto;padding:0 20px 40px}
+h1,h2{line-height:1.2;text-wrap:balance;margin:0}
+h1{font-family:var(--display);font-weight:700}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+p{margin:12px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header{padding:44px 0 32px}
+h1{font-size:clamp(34px,9vw,52px)}
+header p{color:var(--muted);font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+nav a{border:1px solid var(--line);border-radius:4px;padding:4px 10px;text-decoration:none;font:600 15px/1.6 var(--body)}
+nav a:hover{border-color:var(--accent)}
+</style>
+<header id="top">
+  <h1>Історія комп’ютерних ігор</h1>
+  <p>Від світної точки на осцилографі до величезних віртуальних світів.</p>
+  <nav aria-label="Епохи">
+    <a href="#y1950">1950–60-ті</a>
+    <a href="#y1970">1970-ті</a>
+    <a href="#y1980">1980-ті</a>
+    <a href="#y1990">1990-ті</a>
+    <a href="#y2000">2000-ні</a>
+    <a href="#y2010">з 2010-х</a>
+    <a href="#ukraine">Україна</a>
+  </nav>
+</header>
+
+<style>
+section{border-top:1px solid var(--line);padding:32px 0 28px}
+figure{margin:0 0 20px}
+figure svg{display:block;width:100%;height:auto;background:var(--screen);border-radius:8px}
+figcaption{color:var(--muted);font-size:14px;margin-top:6px}
+.years{font:600 15px/1.6 var(--body);color:var(--accent)}
+h2{font-size:clamp(24px,6vw,30px);font-weight:600}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:16px 0 0}
+dt{font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent)}
+dd{margin:0}
+</style>
+
+<section id="y1950">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Осцилограф: на круглому екрані м’яч летить через тенісну сітку">
+      <rect x="34" y="16" width="252" height="148" rx="10" fill="#2a3459"/>
+      <circle cx="116" cy="90" r="62" fill="#071c16" stroke="#8b95bd" stroke-width="6"/>
+      <g stroke="#7dffb0" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M68 116H164M116 116V95"/>
+        <path d="M74 100Q108 28 150 98" stroke-dasharray="1 8"/>
+      </g>
+      <circle cx="150" cy="98" r="5" fill="#7dffb0"/>
+      <g fill="#e9edff"><circle cx="213" cy="54" r="13"/><circle cx="255" cy="54" r="13"/><circle cx="213" cy="96" r="13"/><circle cx="255" cy="96" r="13"/></g>
+      <path d="M213 54l-7-7M255 54v-10M213 96h10M255 96l-8 6" stroke="#2a3459" stroke-width="3" stroke-linecap="round"/>
+      <rect x="200" y="128" width="26" height="12" rx="3" fill="#ffc857"/>
+      <rect x="242" y="128" width="26" height="12" rx="3" fill="#ff7a6b"/>
+    </svg>
+    <figcaption>Теніс на екрані осцилографа</figcaption>
+  </figure>
+  <div class="years">1950–1960-ті</div>
+  <h2>Перші досліди</h2>
+  <p>Перші ігри з’явилися в лабораторіях та університетах. Комп’ютери тоді займали цілі кімнати, тож пограти могли лише одиниці.</p>
+  <dl>
+    <dt>1950</dt><dd>«Bertie the Brain»: машина для гри в хрестики-нулики на виставці в Торонто.</dd>
+    <dt>1952</dt><dd>OXO Александра Дугласа: хрестики-нулики з графікою на екрані.</dd>
+    <dt>1958</dt><dd>Tennis for Two Вільяма Гіґінботама: теніс на осцилографі.</dd>
+    <dt>1962</dt><dd>Spacewar!: космічна дуель, створена в MIT Стівом Расселом і друзями.</dd>
+  </dl>
+</section>
+
+<section id="y1970">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Ігровий автомат із двома ракетками та м’ячем на екрані">
+      <rect x="60" y="170" width="200" height="3" fill="#4b5684"/>
+      <path d="M108 10H212V100L224 116V124H212V170H108V124H96V116L108 100Z" fill="#4455b8"/>
+      <rect x="114" y="16" width="92" height="18" fill="#ffc857"/>
+      <text x="160" y="30" text-anchor="middle" font-family="'Pixelify Sans',monospace" font-weight="700" font-size="15" fill="#141a30">ARCADE</text>
+      <rect x="116" y="40" width="88" height="56" fill="#05070f"/>
+      <g fill="#e9edff">
+        <rect x="122" y="52" width="4" height="18"/><rect x="194" y="68" width="4" height="18"/><rect x="172" y="62" width="5" height="5"/>
+        <path d="M158 43h3v6h-3zM158 55h3v6h-3zM158 67h3v6h-3zM158 79h3v6h-3z"/>
+      </g>
+      <path d="M108 101H212L224 116H96Z" fill="#e9edff"/>
+      <path d="M132 110V101" stroke="#2a3459" stroke-width="4"/>
+      <circle cx="132" cy="99" r="6" fill="#ff7a6b"/>
+      <ellipse cx="174" cy="109" rx="6" ry="4" fill="#ff7a6b"/>
+      <ellipse cx="191" cy="109" rx="6" ry="4" fill="#3148c8"/>
+      <rect x="144" y="134" width="32" height="26" rx="2" fill="#2a3459"/>
+      <rect x="158" y="140" width="4" height="13" fill="#ffc857"/>
+    </svg>
+    <figcaption>Аркадний автомат із настільним тенісом</figcaption>
+  </figure>
+  <div class="years">1970-ті</div>
+  <h2>Автомати та приставки</h2>
+  <p>Ігри вийшли з лабораторій. У барах і торгових центрах запрацювали ігрові автомати, а вдома з’явилися приставки, що під’єднувалися до телевізора.</p>
+  <dl>
+    <dt>1971</dt><dd>Computer Space, перший комерційний аркадний відеоавтомат.</dd>
+    <dt>1972</dt><dd>Magnavox Odyssey, перша домашня ігрова консоль.</dd>
+    <dt>1972</dt><dd>Pong від Atari стає хітом.</dd>
+    <dt>1977</dt><dd>Atari 2600 робить популярними змінні картриджі.</dd>
+    <dt>1978</dt><dd>Space Invaders з Японії спричиняє аркадний бум.</dd>
+  </dl>
+</section>
+
+<section id="y1980">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Портативна приставка з головоломкою з кольорових блоків">
+      <rect x="34" y="31" width="252" height="118" rx="22" fill="#c5cbe6"/>
+      <rect x="102" y="39" width="116" height="102" rx="4" fill="#2a3459"/>
+      <rect x="124" y="45" width="72" height="90" fill="#05070f"/>
+      <path fill="#b693ff" d="M151.5 63.5h8v8h-8zM160.5 63.5h8v8h-8zM169.5 63.5h8v8h-8zM160.5 72.5h8v8h-8z"/>
+      <path fill="#5ee0d0" d="M124.5 126.5h8v8h-8zM133.5 126.5h8v8h-8zM142.5 126.5h8v8h-8zM151.5 126.5h8v8h-8z"/>
+      <path fill="#ffc857" d="M160.5 117.5h8v8h-8zM169.5 117.5h8v8h-8zM160.5 126.5h8v8h-8zM169.5 126.5h8v8h-8z"/>
+      <path fill="#ff7a6b" d="M178.5 108.5h8v8h-8zM187.5 108.5h8v8h-8zM187.5 117.5h8v8h-8zM187.5 126.5h8v8h-8z"/>
+      <path fill="#7dffb0" d="M124.5 117.5h8v8h-8zM133.5 117.5h8v8h-8zM133.5 108.5h8v8h-8zM142.5 108.5h8v8h-8z"/>
+      <path fill="#2a3459" d="M62 72h12v12h12v12H74v12H62V96H50V84h12z"/>
+      <circle cx="240" cy="99" r="10" fill="#ff7a6b"/><circle cx="263" cy="82" r="10" fill="#ff7a6b"/>
+      <rect x="52" y="127" width="17" height="6" rx="3" fill="#6d769f"/><rect x="75" y="127" width="17" height="6" rx="3" fill="#6d769f"/>
+    </svg>
+    <figcaption>Портативна приставка з головоломкою</figcaption>
+  </figure>
+  <div class="years">1980-ті</div>
+  <h2>Золота доба, криза й відродження</h2>
+  <p>В іграх з’явилися впізнавані герої. У 1983 році ринок у Північній Америці обвалився через перенасичення та багато слабких ігор, але японські компанії повернули інтерес гравців.</p>
+  <dl>
+    <dt>1980</dt><dd>Pac-Man стає символом аркад.</dd>
+    <dt>1983</dt><dd>У Японії виходить приставка Famicom, відома в інших країнах як NES.</dd>
+    <dt>1984</dt><dd>Олексій Пажитнов створює Tetris.</dd>
+    <dt>1985</dt><dd>Super Mario Bros. задає зразок для платформерів.</dd>
+    <dt>1989</dt><dd>Портативна Game Boy дозволяє грати будь-де.</dd>
+  </dl>
+</section>
+
+<section id="y1990">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Домашній комп’ютер із тривимірним коридором на моніторі">
+      <rect x="84" y="8" width="152" height="114" rx="8" fill="#d9d4c5"/>
+      <path d="M94 18H226L180 44H140Z" fill="#232b4a"/>
+      <path d="M94 110H226L180 84H140Z" fill="#3d4f46"/>
+      <path d="M94 18L140 44V84L94 110Z" fill="#94494a"/>
+      <path d="M226 18L180 44V84L226 110Z" fill="#743738"/>
+      <rect x="140" y="44" width="40" height="40" fill="#b56259"/>
+      <rect x="153" y="57" width="14" height="27" fill="#3a2020"/>
+      <path d="M94 64H140M180 64H226M110 27V101M126 36V92M210 27V101M194 36V92" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+      <path d="M155 64h10M160 59v10" stroke="#e9edff" stroke-width="1.5"/>
+      <rect x="94" y="100" width="132" height="10" fill="#05070f"/>
+      <rect x="99" y="103" width="34" height="4" fill="#ff7a6b"/><rect x="191" y="103" width="30" height="4" fill="#ffc857"/>
+      <circle cx="224" cy="116" r="2.5" fill="#3aa866"/>
+      <rect x="142" y="122" width="36" height="8" fill="#b4afa1"/>
+      <rect x="72" y="130" width="176" height="22" rx="3" fill="#d9d4c5"/>
+      <path d="M84 137h28M84 141h28M84 145h28" stroke="#8d887b" stroke-width="1.5"/>
+      <rect x="178" y="139" width="46" height="4" fill="#6b675c"/><rect x="232" y="137" width="8" height="8" rx="2" fill="#8d887b"/>
+      <rect x="86" y="156" width="128" height="20" rx="3" fill="#c5c1b3"/>
+      <path d="M91 161H209M91 166H209" stroke="#6b675c" stroke-width="3" stroke-dasharray="7 2.1"/>
+      <path d="M122 172H178" stroke="#6b675c" stroke-width="3"/>
+      <rect x="224" y="155" width="18" height="23" rx="9" fill="#d9d4c5"/>
+      <path d="M233 156v8M225 164h16" stroke="#8d887b"/>
+    </svg>
+    <figcaption>Домашній ПК і тривимірний коридор</figcaption>
+  </figure>
+  <div class="years">1990-ті</div>
+  <h2>Три виміри та мережа</h2>
+  <p>Пласкі картинки поступилися об’ємним світам, ігри почали випускати на компакт-дисках, а гравці стали змагатися між собою через мережу.</p>
+  <dl>
+    <dt>1992</dt><dd>Wolfenstein 3D закладає основи шутерів від першої особи.</dd>
+    <dt>1993</dt><dd>Doom робить популярними мережеві бої.</dd>
+    <dt>1994</dt><dd>Виходить перша PlayStation.</dd>
+    <dt>1997</dt><dd>Ultima Online збирає тисячі гравців в одному світі.</dd>
+    <dt>1998</dt><dd>Half-Life і StarCraft стають класикою.</dd>
+  </dl>
+</section>
+
+<section id="y2000">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Чотири гравці, з’єднані через земну кулю">
+      <path d="M76 45L119 70M244 45L201 70M76 136L119 111M244 136L201 111" stroke="#8b95bd" stroke-width="2" stroke-dasharray="4 4"/>
+      <circle cx="160" cy="90" r="44" fill="#2b479c" stroke="#5ee0d0" stroke-width="2"/>
+      <g fill="none" stroke="#5ee0d0" stroke-width="1.5"><ellipse cx="160" cy="90" rx="20" ry="44"/><path d="M116 90H204M122 68H198M122 112H198M160 46V134"/></g>
+      <g fill="#ffc857"><rect x="94" y="54" width="7" height="7"/><rect x="219" y="54" width="7" height="7"/><rect x="94" y="120" width="7" height="7"/><rect x="219" y="120" width="7" height="7"/></g>
+      <g fill="#e9edff">
+        <path d="M30 22h46v32H59v6h8v3H39v-3h8v-6H30z"/><path d="M244 22h46v32h-17v6h8v3h-28v-3h8v-6h-17z"/>
+        <path d="M30 118h46v32H59v6h8v3H39v-3h8v-6H30z"/><path d="M244 118h46v32h-17v6h8v3h-28v-3h8v-6h-17z"/>
+      </g>
+      <rect x="34" y="26" width="38" height="24" fill="#ff7a6b"/><rect x="248" y="26" width="38" height="24" fill="#7dffb0"/>
+      <rect x="34" y="122" width="38" height="24" fill="#ffc857"/><rect x="248" y="122" width="38" height="24" fill="#b693ff"/>
+      <g fill="#141a30">
+        <circle cx="53" cy="35" r="5"/><path d="M43 50a10 8 0 0 1 20 0z"/><circle cx="267" cy="35" r="5"/><path d="M257 50a10 8 0 0 1 20 0z"/>
+        <circle cx="53" cy="131" r="5"/><path d="M43 146a10 8 0 0 1 20 0z"/><circle cx="267" cy="131" r="5"/><path d="M257 146a10 8 0 0 1 20 0z"/>
+      </g>
+    </svg>
+    <figcaption>Гравці з різних місць в одній мережі</figcaption>
+  </figure>
+  <div class="years">2000-ні</div>
+  <h2>Ігри стають масовими</h2>
+  <p>Швидкий інтернет зробив онлайн-гру звичною, а телефони та приставки з керуванням рухами залучили тих, хто раніше не грав.</p>
+  <dl>
+    <dt>2000</dt><dd>PlayStation 2, одна з найпродаваніших консолей в історії.</dd>
+    <dt>2003</dt><dd>Запуск Steam, майбутньої великої цифрової крамниці ігор.</dd>
+    <dt>2004</dt><dd>World of Warcraft захоплює мільйони.</dd>
+    <dt>2006</dt><dd>Nintendo Wii пропонує грати рухами тіла.</dd>
+    <dt>2008</dt><dd>App Store відкриває шлях мобільним хітам.</dd>
+    <dt>2009</dt><dd>З’являється перша версія Minecraft.</dd>
+  </dl>
+</section>
+
+<section id="y2010">
+  <figure>
+    <svg viewBox="0 0 320 180" role="img" aria-label="Шолом віртуальної реальності та смартфон із грою">
+      <path d="M50 90C50 28 180 28 180 90M115 44V72" fill="none" stroke="#6d769f" stroke-width="10"/>
+      <rect x="40" y="66" width="150" height="72" rx="24" fill="#e9edff"/>
+      <rect x="52" y="78" width="126" height="44" rx="18" fill="#232d57"/>
+      <g fill="#46579f"><circle cx="85" cy="100" r="14"/><circle cx="145" cy="100" r="14"/></g>
+      <g fill="#5ee0d0"><circle cx="85" cy="100" r="6"/><circle cx="145" cy="100" r="6"/></g>
+      <path d="M101 139Q115 118 129 139Z" style="fill:var(--screen)"/>
+      <rect x="226" y="24" width="66" height="132" rx="11" fill="#e9edff"/>
+      <rect x="231" y="35" width="56" height="108" rx="3" fill="#05070f"/>
+      <rect x="250" y="29" width="18" height="3" rx="1.5" fill="#8b95bd"/><rect x="248" y="149" width="22" height="3" rx="1.5" fill="#8b95bd"/>
+      <rect x="237" y="41" width="26" height="4" fill="#ffc857"/>
+      <g fill="none" stroke-width="10" stroke-linecap="round">
+        <path stroke="#ff7a6b" d="M240 56h0M266 56h0M253 70h0M279 84h0M240 98h0M266 112h0M253 126h0"/>
+        <path stroke="#5ee0d0" d="M253 56h0M240 84h0M266 84h0M279 98h0M253 112h0M240 126h0"/>
+        <path stroke="#ffc857" d="M279 56h0M240 70h0M253 98h0M279 112h0M266 126h0"/>
+        <path stroke="#b693ff" d="M266 70h0M279 70h0M253 84h0M266 98h0M240 112h0M279 126h0"/>
+      </g>
+    </svg>
+    <figcaption>VR-шолом і смартфон</figcaption>
+  </figure>
+  <div class="years">2010-ті — сьогодні</div>
+  <h2>Ігри всюди</h2>
+  <p>Грають на телефонах, приставках, комп’ютерах і в шоломах віртуальної реальності. Кіберспорт збирає мільйони глядачів, а стріми ігор дивляться, наче спортивні трансляції.</p>
+  <dl>
+    <dt>2011</dt><dd>Повна версія Minecraft і запуск Twitch.</dd>
+    <dt>2016</dt><dd>Pokémon Go та VR-шоломи Oculus Rift і HTC Vive.</dd>
+    <dt>2017</dt><dd>Nintendo Switch і бум Fortnite.</dd>
+    <dt>2020</dt><dd>PlayStation 5 та Xbox Series X|S.</dd>
+    <dt>2025</dt><dd>Виходить Nintendo Switch 2.</dd>
+  </dl>
+</section>
+
+<section id="ukraine">
+  <div class="years">Українські студії</div>
+  <h2>Україна на ігровій мапі</h2>
+  <p>Кілька ігор з України знають гравці в усьому світі.</p>
+  <dl>
+    <dt>2001</dt><dd>«Козаки: Європейські війни», стратегія від GSC Game World.</dd>
+    <dt>2007</dt><dd>S.T.A.L.K.E.R.: Тінь Чорнобиля від тієї ж студії.</dd>
+    <dt>2010</dt><dd>Metro 2033 від київської студії 4A Games.</dd>
+    <dt>2024</dt><dd>S.T.A.L.K.E.R. 2: Серце Чорнобиля, яку завершували під час повномасштабної війни.</dd>
+  </dl>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px}
+</style>
+<footer>
+  Ілюстрації намальовані для цієї сторінки: це спрощені образи, а не фотографії.
+  <p><a href="#top">Нагору ↑</a></p>
+</footer>
+</main>
+</body>
+</html>
